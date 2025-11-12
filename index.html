@@ -1,2 +1,611 @@
-v
-v
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Dhika Angga</title>
+  <style>
+    /* ====== RESET DAN DASAR ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+      background: linear-gradient(135deg, #0052D4, #4364F7, #6FB1FC);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1em;
+      opacity: 0.9;
+    }
+
+    /* ====== NAVBAR ====== */
+    nav {
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin: 15px;
+    }
+
+    nav ul li a {
+      color: #333;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #0052D4;
+    }
+
+    /* ====== BAGIAN UTAMA ====== */
+    section {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    section h2 {
+      color: #0052D4;
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 1.8em;
+    }
+
+    /* ====== TENTANG SAYA ====== */
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .about img {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .about .text {
+      max-width: 550px;
+    }
+
+    .about .text p {
+      font-size: 1.05em;
+      text-align: justify;
+    }
+
+    /* ====== KEAHLIAN ====== */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-box {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .skill-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .skill-box h3 {
+      color: #0052D4;
+      margin-bottom: 10px;
+    }
+
+    /* ====== PROYEK ====== */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .project-card .content {
+      padding: 15px;
+    }
+
+    .project-card h3 {
+      color: #0052D4;
+      margin-bottom: 8px;
+    }
+
+    /* ====== KONTAK ====== */
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      font-size: 1.05em;
+      margin-bottom: 10px;
+    }
+
+    .contact a {
+      color: white;
+      background: #0052D4;
+      padding: 10px 25px;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .contact a:hover {
+      background: #003e9e;
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      background: #0052D4;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 2em; }
+      .about img { width: 180px; height: 180px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header>
+    <h1>Dhika Angga</h1>
+    <p>Siswa SMK | Web Developer Pemula | Siap Berkarya di Dunia Profesional</p>
+  </header>
+
+  <!-- ====== NAVIGATION ====== -->
+  <nav>
+    <ul>
+      <li><a href="#tentang">Tentang Saya</a></li>
+      <li><a href="#keahlian">Keahlian</a></li>
+      <li><a href="#proyek">Proyek</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- ====== TENTANG SAYA ====== -->
+  <section id="tentang">
+    <h2>Tentang Saya</h2>
+    <div class="about">
+      <img src="https://via.placeholder.com/220" alt="Foto Dhika Angga">
+      <div class="text">
+        <p>
+          Halo! Saya <strong>Dhika Angga</strong>, seorang siswa SMK yang memiliki minat besar di bidang teknologi dan pengembangan web.
+          Saya berpengalaman membuat website sederhana menggunakan HTML, CSS, dan JavaScript.  
+          Saya memiliki semangat belajar tinggi, siap bekerja sama dalam tim, serta berkomitmen untuk terus berkembang dalam dunia IT.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== KEAHLIAN ====== -->
+  <section id="keahlian">
+    <h2>Keahlian</h2>
+    <div class="skills">
+      <div class="skill-box">
+        <h3>HTML & CSS</h3>
+        <p>Mahir dalam membuat tampilan web yang rapi dan responsif.</p>
+      </div>
+      <div class="skill-box">
+        <h3>JavaScript</h3>
+        <p>Memahami logika dasar dan interaksi dinamis pada web.</p>
+      </div>
+      <div class="skill-box">
+        <h3>Desain Web</h3>
+        <p>Dapat membuat desain modern menggunakan Figma atau Canva.</p>
+      </div>
+      <div class="skill-box">
+        <h3>Microsoft Office</h3>
+        <p>Mampu menggunakan Word, Excel, dan PowerPoint secara profesional.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROYEK ====== -->
+  <section id="proyek">
+    <h2>Proyek Saya</h2>
+    <div class="projects">
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="Proyek 1">
+        <div class="content">
+          <h3>Website Sekolah</h3>
+          <p>Membuat website profil sekolah menggunakan HTML, CSS, dan sedikit JavaScript.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="Proyek 2">
+        <div class="content">
+          <h3>Landing Page Produk</h3>
+          <p>Desain halaman promosi produk lokal dengan tampilan menarik dan profesional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== KONTAK ====== -->
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <div class="contact">
+      <p>Ingin bekerja sama atau merekrut saya?</p>
+      <p>Email: <strong>dhika.angga@example.com</strong></p>
+      <a href="mailto:dhika.angga@example.com">Hubungi Saya</a>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <p>© 2025 Dhika Angga. Semua Hak Dilindungi.</p>
+  </footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Dhika Angga</title>
+  <style>
+    /* ====== RESET DAN DASAR ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+      background: linear-gradient(135deg, #0052D4, #4364F7, #6FB1FC);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1em;
+      opacity: 0.9;
+    }
+
+    /* ====== NAVBAR ====== */
+    nav {
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin: 15px;
+    }
+
+    nav ul li a {
+      color: #333;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #0052D4;
+    }
+
+    /* ====== BAGIAN UTAMA ====== */
+    section {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    section h2 {
+      color: #0052D4;
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 1.8em;
+    }
+
+    /* ====== TENTANG SAYA ====== */
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .about img {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .about .text {
+      max-width: 550px;
+    }
+
+    .about .text p {
+      font-size: 1.05em;
+      text-align: justify;
+    }
+
+    /* ====== KEAHLIAN ====== */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-box {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .skill-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .skill-box h3 {
+      color: #0052D4;
+      margin-bottom: 10px;
+    }
+
+    /* ====== PROYEK ====== */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .project-card .content {
+      padding: 15px;
+    }
+
+    .project-card h3 {
+      color: #0052D4;
+      margin-bottom: 8px;
+    }
+
+    /* ====== KONTAK ====== */
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      font-size: 1.05em;
+      margin-bottom: 10px;
+    }
+
+    .contact a {
+      color: white;
+      background: #0052D4;
+      padding: 10px 25px;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .contact a:hover {
+      background: #003e9e;
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      background: #0052D4;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 2em; }
+      .about img { width: 180px; height: 180px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header>
+    <h1>Dhika Angga</h1>
+    <p>Siswa SMK | Web Developer Pemula | Siap Berkarya di Dunia Profesional</p>
+  </header>
+
+  <!-- ====== NAVIGATION ====== -->
+  <nav>
+    <ul>
+      <li><a href="#tentang">Tentang Saya</a></li>
+      <li><a href="#keahlian">Keahlian</a></li>
+      <li><a href="#proyek">Proyek</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- ====== TENTANG SAYA ====== -->
+  <section id="tentang">
+    <h2>Tentang Saya</h2>
+    <div class="about">
+      <img src="https://via.placeholder.com/220" alt="Foto Dhika Angga">
+      <div class="text">
+        <p>
+          Halo! Saya <strong>Dhika Angga</strong>, seorang siswa SMK yang memiliki minat besar di bidang teknologi dan pengembangan web.
+          Saya berpengalaman membuat website sederhana menggunakan HTML, CSS, dan JavaScript.  
+          Saya memiliki semangat belajar tinggi, siap bekerja sama dalam tim, serta berkomitmen untuk terus berkembang dalam dunia IT.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== KEAHLIAN ====== -->
+  <section id="keahlian">
+    <h2>Keahlian</h2>
+    <div class="skills">
+      <div class="skill-box">
+        <h3>HTML & CSS</h3>
+        <p>Mahir dalam membuat tampilan web yang rapi dan responsif.</p>
+      </div>
+      <div class="skill-box">
+        <h3>JavaScript</h3>
+        <p>Memahami logika dasar dan interaksi dinamis pada web.</p>
+      </div>
+      <div class="skill-box">
+        <h3>Desain Web</h3>
+        <p>Dapat membuat desain modern menggunakan Figma atau Canva.</p>
+      </div>
+      <div class="skill-box">
+        <h3>Microsoft Office</h3>
+        <p>Mampu menggunakan Word, Excel, dan PowerPoint secara profesional.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROYEK ====== -->
+  <section id="proyek">
+    <h2>Proyek Saya</h2>
+    <div class="projects">
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="Proyek 1">
+        <div class="content">
+          <h3>Website Sekolah</h3>
+          <p>Membuat website profil sekolah menggunakan HTML, CSS, dan sedikit JavaScript.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x200" alt="Proyek 2">
+        <div class="content">
+          <h3>Landing Page Produk</h3>
+          <p>Desain halaman promosi produk lokal dengan tampilan menarik dan profesional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== KONTAK ====== -->
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <div class="contact">
+      <p>Ingin bekerja sama atau merekrut saya?</p>
+      <p>Email: <strong>dhika.angga@example.com</strong></p>
+      <a href="mailto:dhika.angga@example.com">Hubungi Saya</a>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <p>© 2025 Dhika Angga. Semua Hak Dilindungi.</p>
+  </footer>
+
+</body>
+  </html>
